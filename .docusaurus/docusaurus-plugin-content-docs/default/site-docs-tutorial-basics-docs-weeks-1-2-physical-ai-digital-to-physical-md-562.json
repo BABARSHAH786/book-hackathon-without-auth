@@ -1,0 +1,24 @@
+{
+  "id": "tutorial-basics/docs/weeks-1-2-physical-ai/digital-to-physical",
+  "title": "From Digital AI to Robots That Understand Physical Laws",
+  "description": "Learning Objectives",
+  "source": "@site/docs/tutorial-basics/docs/weeks-1-2-physical-ai/digital-to-physical.md",
+  "sourceDirName": "tutorial-basics/docs/weeks-1-2-physical-ai",
+  "slug": "/tutorial-basics/docs/weeks-1-2-physical-ai/digital-to-physical",
+  "permalink": "/docs/tutorial-basics/docs/weeks-1-2-physical-ai/digital-to-physical",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/tutorial-basics/docs/weeks-1-2-physical-ai/digital-to-physical.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "chapter-4-urdf-robot-modeling",
+    "permalink": "/docs/tutorial-basics/chapter-4-urdf-robot-modeling"
+  },
+  "next": {
+    "title": "Introduction to Physical AI and Embodied Intelligence",
+    "permalink": "/docs/tutorial-basics/docs/weeks-1-2-physical-ai/introduction"
+  }
+}

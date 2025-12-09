@@ -1,0 +1,376 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/blog-b2f": {
+    "__comp": "__comp---theme-blog-list-pagea-6-a-7ba",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blog-766-e3c"
+      },
+      {
+        "content": "content---blogf-4-f-cd7"
+      },
+      {
+        "content": "content---blog-871-381"
+      },
+      {
+        "content": "content---blog-925-e00"
+      }
+    ],
+    "__props": "__props---blogc-15-573"
+  },
+  "/blog/archive-182": {
+    "__comp": "__comp---theme-blog-archive-page-9-e-4-1d8",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "__props": "__props---blog-archivef-81-229"
+  },
+  "/blog/authors-0b7": {
+    "__comp": "__comp---theme-blog-pages-blog-authors-list-page-621-70c",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "__props": "__props---blog-authorsef-8-44f"
+  },
+  "/blog/authors/all-sebastien-lorber-articles-4a1": {
+    "__comp": "__comp---theme-blog-pages-blog-authors-posts-page-33-f-bd5",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "items": [
+      {
+        "content": "content---blog-766-e3c"
+      },
+      {
+        "content": "content---blogf-4-f-cd7"
+      },
+      {
+        "content": "content---blog-925-e00"
+      }
+    ],
+    "sidebar": "sidebar---blog-814-8ac",
+    "__props": "__props---blog-authors-all-sebastien-lorber-articlesc-9-c-639"
+  },
+  "/blog/authors/yangshun-a68": {
+    "__comp": "__comp---theme-blog-pages-blog-authors-posts-page-33-f-bd5",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "items": [
+      {
+        "content": "content---blog-766-e3c"
+      },
+      {
+        "content": "content---blog-871-381"
+      },
+      {
+        "content": "content---blog-925-e00"
+      }
+    ],
+    "sidebar": "sidebar---blog-814-8ac",
+    "__props": "__props---blog-authors-yangshun-1-de-d0c"
+  },
+  "/blog/first-blog-post-89a": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "content": "content---blog-first-blog-poste-27-4a1"
+  },
+  "/blog/long-blog-post-9ad": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "content": "content---blog-long-blog-post-736-bc7"
+  },
+  "/blog/mdx-blog-post-e9f": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "content": "content---blog-mdx-blog-post-593-37b"
+  },
+  "/blog/tags-287": {
+    "__comp": "__comp---theme-blog-tags-list-page-01-a-d0b",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "__props": "__props---blog-tags-3-a-2-fa2"
+  },
+  "/blog/tags/docusaurus-704": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blog-766-e3c"
+      },
+      {
+        "content": "content---blogf-4-f-cd7"
+      },
+      {
+        "content": "content---blog-871-381"
+      },
+      {
+        "content": "content---blog-925-e00"
+      }
+    ],
+    "__props": "__props---blog-tags-docusaurus-321-832"
+  },
+  "/blog/tags/facebook-858": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blog-766-e3c"
+      }
+    ],
+    "__props": "__props---blog-tags-facebooke-5-a-514"
+  },
+  "/blog/tags/hello-299": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blog-766-e3c"
+      },
+      {
+        "content": "content---blog-871-381"
+      }
+    ],
+    "__props": "__props---blog-tags-hellof-82-2fd"
+  },
+  "/blog/tags/hola-00d": {
+    "__comp": "__comp---theme-blog-tags-posts-page-687-b6c",
+    "__context": {
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "items": [
+      {
+        "content": "content---blog-925-e00"
+      }
+    ],
+    "__props": "__props---blog-tags-hola-5-e-9-9a3"
+  },
+  "/blog/welcome-d2b": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---blog-authorsace-e7d"
+      },
+      "plugin": "plugin---blog-369-22e"
+    },
+    "sidebar": "sidebar---blog-814-8ac",
+    "content": "content---blog-welcomed-9-f-ffb"
+  },
+  "/markdown-page-3d7": {
+    "__comp": "__comp---theme-mdx-page-1-f-3-b90",
+    "__context": {
+      "plugin": "plugin---markdown-pagea-74-7b5"
+    },
+    "content": "content---markdown-page-393-028"
+  },
+  "/docs-0bd": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---docsaba-d7c"
+    }
+  },
+  "/docs-883": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---docs-005-788"
+  },
+  "/docs-931": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/docs/Chapter 1 Introduction to Physical AI/digital-to-physical-5b5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-1-introduction-to-physical-ai-digital-to-physical-305-f8f"
+  },
+  "/docs/Chapter 1 Introduction to Physical AI/history-evolution-82e": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-1-introduction-to-physical-ai-history-evolution-2-e-4-6f8"
+  },
+  "/docs/Chapter 1 Introduction to Physical AI/humanoid-landscape-a4c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-1-introduction-to-physical-ai-humanoid-landscape-438-27f"
+  },
+  "/docs/Chapter 1 Introduction to Physical AI/introduction-187": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-1-introduction-to-physical-ai-introductiona-21-ba6"
+  },
+  "/docs/Chapter 1 Introduction to Physical AI/sensor-systems-7c2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-1-introduction-to-physical-ai-sensor-systems-6-c-6-0de"
+  },
+  "/docs/Chapter 2 ROS 2 Fundamentals/introduction-d20": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-2-ros-2-fundamentals-introduction-08-b-cc1"
+  },
+  "/docs/Chapter 2 ROS 2 Fundamentals/Launch files ka istemal aur parameter management-a60": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-2-ros-2-fundamentals-launch-files-ka-istemal-aur-parameter-management-907-04a"
+  },
+  "/docs/Chapter 2 ROS 2 Fundamentals/nodes-topics-services-fd0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-2-ros-2-fundamentals-nodes-topics-services-1-fc-57f"
+  },
+  "/docs/Chapter 2 ROS 2 Fundamentals/python-rclpy-954": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-2-ros-2-fundamentals-python-rclpy-0-db-bbd"
+  },
+  "/docs/Chapter 2 ROS 2 Fundamentals/ROS 2 architecture aur core concepts.-22d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-2-ros-2-fundamentals-ros-2-architecture-aur-core-concepts-28-b-fe2"
+  },
+  "/docs/Chapter 3 Robot Simulation with Gazebo/Gazebo_Physics_Sensors-f25": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-3-robot-simulation-with-gazebo-gazebo-physics-sensorsc-6-a-414"
+  },
+  "/docs/Chapter 3 Robot Simulation with Gazebo/gazebo_setup-ec5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-3-robot-simulation-with-gazebo-gazebo-setup-58-c-a3d"
+  },
+  "/docs/Chapter 3 Robot Simulation with Gazebo/Introduction to Unity for robot visualization-0b0": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-3-robot-simulation-with-gazebo-introduction-to-unity-for-robot-visualization-0-d-2-a16"
+  },
+  "/docs/Chapter 3 Robot Simulation with Gazebo/URDF and SDF robot description formats-7cb": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-3-robot-simulation-with-gazebo-urdf-and-sdf-robot-description-formatsa-7-f-998"
+  },
+  "/docs/Chapter 4 NVIDIA Isaac Platform/AI-powered perception and manipulation-4f6": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-4-nvidia-isaac-platform-ai-powered-perception-and-manipulation-9-f-1-bfb"
+  },
+  "/docs/Chapter 4 NVIDIA Isaac Platform/NVIDIA Isaac SDK and Isaac Sim-689": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-4-nvidia-isaac-platform-nvidia-isaac-sdk-and-isaac-sim-791-6e1"
+  },
+  "/docs/Chapter 4 NVIDIA Isaac Platform/Reinforcement learning for robot control-a45": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-4-nvidia-isaac-platform-reinforcement-learning-for-robot-control-116-7d8"
+  },
+  "/docs/Chapter 4 NVIDIA Isaac Platform/Sim-to-real transfer techniques-3a1": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-4-nvidia-isaac-platform-sim-to-real-transfer-techniques-27-b-f20"
+  },
+  "/docs/Chapter 5 Humanoid Robot Development/Bipedal locomotion and balance control-16d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-5-humanoid-robot-development-bipedal-locomotion-and-balance-control-712-e98"
+  },
+  "/docs/Chapter 5 Humanoid Robot Development/Humanoid robot kinematics and dynamics-3bc": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-5-humanoid-robot-development-humanoid-robot-kinematics-and-dynamics-21-c-618"
+  },
+  "/docs/Chapter 5 Humanoid Robot Development/Manipulation and grasping with humanoid hands-c27": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-5-humanoid-robot-development-manipulation-and-grasping-with-humanoid-hands-51-b-14b"
+  },
+  "/docs/Chapter 5 Humanoid Robot Development/Natural human-robot interaction design-172": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-5-humanoid-robot-development-natural-human-robot-interaction-designaf-1-cac"
+  },
+  "/docs/Chapter 6 Conversational Robotics/Integrating GPT models for conversational AI in robots-a7c": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-6-conversational-robotics-integrating-gpt-models-for-conversational-ai-in-robots-8-fd-93a"
+  },
+  "/docs/Chapter 6 Conversational Robotics/Multi-modal interaction-d49": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-6-conversational-robotics-multi-modal-interaction-952-196"
+  },
+  "/docs/Chapter 6 Conversational Robotics/Speech recognition and natural language understanding-a5d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-chapter-6-conversational-robotics-speech-recognition-and-natural-language-understandingb-09-ebd"
+  },
+  "/docs/intro-61d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-intro-0-e-3-be1"
+  },
+  "/-2e1": {
+    "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
+    "__context": {
+      "plugin": "plugin---markdown-pagea-74-7b5"
+    },
+    "config": "config---5-e-9-4f3"
+  }
+}

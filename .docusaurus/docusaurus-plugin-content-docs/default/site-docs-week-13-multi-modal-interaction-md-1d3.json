@@ -1,0 +1,24 @@
+{
+  "id": "Week 13/Multi-modal interaction",
+  "title": "Week 13: Conversational Robotics",
+  "description": "Topic: Speech Recognition and Natural Language Understanding (NLU)",
+  "source": "@site/docs/Week 13/Multi-modal interaction.md",
+  "sourceDirName": "Week 13",
+  "slug": "/Week 13/Multi-modal interaction",
+  "permalink": "/docs/Week 13/Multi-modal interaction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Week 13/Multi-modal interaction.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Week 13: Conversational Robotics",
+    "permalink": "/docs/Week 13/Integrating GPT models for conversational AI in robots"
+  },
+  "next": {
+    "title": "Week 13: Conversational Robotics",
+    "permalink": "/docs/Week 13/Speech recognition and natural language understanding"
+  }
+}

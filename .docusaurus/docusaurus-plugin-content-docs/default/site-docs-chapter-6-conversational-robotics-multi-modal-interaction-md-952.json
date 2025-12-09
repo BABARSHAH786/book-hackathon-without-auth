@@ -1,0 +1,24 @@
+{
+  "id": "Chapter 6 Conversational Robotics/Multi-modal interaction",
+  "title": "6.3 Multi-modal interaction: speech, gesture, vision",
+  "description": "Topic: Speech Recognition and Natural Language Understanding (NLU)",
+  "source": "@site/docs/Chapter 6 Conversational Robotics/Multi-modal interaction.md",
+  "sourceDirName": "Chapter 6 Conversational Robotics",
+  "slug": "/Chapter 6 Conversational Robotics/Multi-modal interaction",
+  "permalink": "/docs/Chapter 6 Conversational Robotics/Multi-modal interaction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Chapter 6 Conversational Robotics/Multi-modal interaction.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "6.1 Integrating GPT models for conversational AI in robots",
+    "permalink": "/docs/Chapter 6 Conversational Robotics/Integrating GPT models for conversational AI in robots"
+  },
+  "next": {
+    "title": "6.2 Speech recognition and natural language understanding",
+    "permalink": "/docs/Chapter 6 Conversational Robotics/Speech recognition and natural language understanding"
+  }
+}

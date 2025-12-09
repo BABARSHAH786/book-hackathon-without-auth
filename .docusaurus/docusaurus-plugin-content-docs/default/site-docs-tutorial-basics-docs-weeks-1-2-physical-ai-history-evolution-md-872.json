@@ -1,0 +1,24 @@
+{
+  "id": "tutorial-basics/docs/weeks-1-2-physical-ai/history-evolution",
+  "title": "History and Evolution of Robotics to Physical AI",
+  "description": "Learning Objectives",
+  "source": "@site/docs/tutorial-basics/docs/weeks-1-2-physical-ai/history-evolution.md",
+  "sourceDirName": "tutorial-basics/docs/weeks-1-2-physical-ai",
+  "slug": "/tutorial-basics/docs/weeks-1-2-physical-ai/history-evolution",
+  "permalink": "/docs/tutorial-basics/docs/weeks-1-2-physical-ai/history-evolution",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/tutorial-basics/docs/weeks-1-2-physical-ai/history-evolution.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "From Digital AI to Robots That Understand Physical Laws",
+    "permalink": "/docs/tutorial-basics/docs/weeks-1-2-physical-ai/digital-to-physical"
+  },
+  "next": {
+    "title": "Introduction to Physical AI and Embodied Intelligence",
+    "permalink": "/docs/tutorial-basics/docs/weeks-1-2-physical-ai/introduction"
+  }
+}

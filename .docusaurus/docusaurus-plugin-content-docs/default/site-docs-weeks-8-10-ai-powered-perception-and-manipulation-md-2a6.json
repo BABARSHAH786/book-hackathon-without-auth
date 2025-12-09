@@ -1,0 +1,24 @@
+{
+  "id": "Weeks 8-10/AI-powered perception and manipulation",
+  "title": "**Week 8: Introduction to Unity for Robot Visualization**",
+  "description": "1. Overview",
+  "source": "@site/docs/Weeks 8-10/AI-powered perception and manipulation.md",
+  "sourceDirName": "Weeks 8-10",
+  "slug": "/Weeks 8-10/AI-powered perception and manipulation",
+  "permalink": "/docs/Weeks 8-10/AI-powered perception and manipulation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Weeks 8-10/AI-powered perception and manipulation.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Weeks 11-12: Humanoid Robot Development",
+    "permalink": "/docs/Weeks 11-12/Natural human-robot interaction design"
+  },
+  "next": {
+    "title": "Week 8–10: NVIDIA Isaac Platform",
+    "permalink": "/docs/Weeks 8-10/NVIDIA Isaac SDK and Isaac Sim"
+  }
+}

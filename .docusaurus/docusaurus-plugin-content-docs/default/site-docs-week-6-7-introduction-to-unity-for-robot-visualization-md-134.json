@@ -1,0 +1,24 @@
+{
+  "id": "week 6-7/Introduction to Unity for robot visualization",
+  "title": "Weeks 6--7: Robot Simulation with Gazebo",
+  "description": "Introduction to Unity for Robot Visualization",
+  "source": "@site/docs/week 6-7/Introduction to Unity for robot visualization.md",
+  "sourceDirName": "week 6-7",
+  "slug": "/week 6-7/Introduction to Unity for robot visualization",
+  "permalink": "/docs/week 6-7/Introduction to Unity for robot visualization",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/week 6-7/Introduction to Unity for robot visualization.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Weeks 6--7: Robot Simulation with Gazebo",
+    "permalink": "/docs/week 6-7/Gazebo_Physics_Sensors"
+  },
+  "next": {
+    "title": "Weeks 6--7: Robot Simulation with Gazebo",
+    "permalink": "/docs/week 6-7/URDF and SDF robot description formats"
+  }
+}

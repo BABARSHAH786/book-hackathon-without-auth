@@ -1,0 +1,24 @@
+{
+  "id": "Chapter 5 Humanoid Robot Development/Humanoid robot kinematics and dynamics",
+  "title": "5.1 Humanoid robot kinematics and dynamics",
+  "description": "---",
+  "source": "@site/docs/Chapter 5 Humanoid Robot Development/Humanoid robot kinematics and dynamics.md",
+  "sourceDirName": "Chapter 5 Humanoid Robot Development",
+  "slug": "/Chapter 5 Humanoid Robot Development/Humanoid robot kinematics and dynamics",
+  "permalink": "/docs/Chapter 5 Humanoid Robot Development/Humanoid robot kinematics and dynamics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Chapter 5 Humanoid Robot Development/Humanoid robot kinematics and dynamics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "5.2 Bipedal locomotion and balance control",
+    "permalink": "/docs/Chapter 5 Humanoid Robot Development/Bipedal locomotion and balance control"
+  },
+  "next": {
+    "title": "5.3 Manipulation and grasping with humanoid hands",
+    "permalink": "/docs/Chapter 5 Humanoid Robot Development/Manipulation and grasping with humanoid hands"
+  }
+}

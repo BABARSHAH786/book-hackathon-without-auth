@@ -1,0 +1,28 @@
+{
+  "id": "Chapter 2 ROS 2 Fundamentals/ROS 2 architecture aur core concepts.",
+  "title": "2.1 ROS 2 Architecture and Core Concepts",
+  "description": "Learning Objectives",
+  "source": "@site/docs/Chapter 2 ROS 2 Fundamentals/ROS 2 architecture aur core concepts..md",
+  "sourceDirName": "Chapter 2 ROS 2 Fundamentals",
+  "slug": "/Chapter 2 ROS 2 Fundamentals/ROS 2 architecture aur core concepts.",
+  "permalink": "/docs/Chapter 2 ROS 2 Fundamentals/ROS 2 architecture aur core concepts.",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Chapter 2 ROS 2 Fundamentals/ROS 2 architecture aur core concepts..md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "2.1 ROS 2 Architecture and Core Concepts",
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction to ROS 2",
+    "permalink": "/docs/Chapter 2 ROS 2 Fundamentals/introduction"
+  },
+  "next": {
+    "title": "2.2 Nodes, Topics, Services, and Actions",
+    "permalink": "/docs/Chapter 2 ROS 2 Fundamentals/nodes-topics-services"
+  }
+}

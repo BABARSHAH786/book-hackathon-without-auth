@@ -1,0 +1,24 @@
+{
+  "id": "Week 13/Integrating GPT models for conversational AI in robots",
+  "title": "Week 13: Conversational Robotics",
+  "description": "Topic: Integrating GPT Models for Conversational AI in Robots",
+  "source": "@site/docs/Week 13/Integrating GPT models for conversational AI in robots.md",
+  "sourceDirName": "Week 13",
+  "slug": "/Week 13/Integrating GPT models for conversational AI in robots",
+  "permalink": "/docs/Week 13/Integrating GPT models for conversational AI in robots",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Week 13/Integrating GPT models for conversational AI in robots.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Weeks 11-12: Humanoid Robot Development",
+    "permalink": "/docs/Chapter 5 Humanoid Robot Development/Natural human-robot interaction design"
+  },
+  "next": {
+    "title": "Week 13: Conversational Robotics",
+    "permalink": "/docs/Week 13/Multi-modal interaction"
+  }
+}

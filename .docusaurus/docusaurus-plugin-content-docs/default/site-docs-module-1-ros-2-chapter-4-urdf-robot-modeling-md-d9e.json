@@ -1,0 +1,24 @@
+{
+  "id": "module-1-ros2/chapter-4-urdf-robot-modeling",
+  "title": "chapter-4-urdf-robot-modeling",
+  "description": "<!-- ---",
+  "source": "@site/docs/module-1-ros2/chapter-4-urdf-robot-modeling.md",
+  "sourceDirName": "module-1-ros2",
+  "slug": "/module-1-ros2/chapter-4-urdf-robot-modeling",
+  "permalink": "/docs/module-1-ros2/chapter-4-urdf-robot-modeling",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-1-ros2/chapter-4-urdf-robot-modeling.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "chapter-3-services-actions-parameters",
+    "permalink": "/docs/module-1-ros2/chapter-3-services-actions-parameters"
+  },
+  "next": {
+    "title": "chapter-5-launch-files-packages",
+    "permalink": "/docs/module-1-ros2/chapter-5-launch-files-packages"
+  }
+}

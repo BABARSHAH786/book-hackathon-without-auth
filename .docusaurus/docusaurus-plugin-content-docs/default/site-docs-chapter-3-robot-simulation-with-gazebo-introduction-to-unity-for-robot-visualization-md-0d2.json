@@ -1,0 +1,24 @@
+{
+  "id": "Chapter 3 Robot Simulation with Gazebo/Introduction to Unity for robot visualization",
+  "title": "3.4 Introduction to Unity for robot visualization",
+  "description": "Introduction to Unity for Robot Visualization",
+  "source": "@site/docs/Chapter 3 Robot Simulation with Gazebo/Introduction to Unity for robot visualization.md",
+  "sourceDirName": "Chapter 3 Robot Simulation with Gazebo",
+  "slug": "/Chapter 3 Robot Simulation with Gazebo/Introduction to Unity for robot visualization",
+  "permalink": "/docs/Chapter 3 Robot Simulation with Gazebo/Introduction to Unity for robot visualization",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Chapter 3 Robot Simulation with Gazebo/Introduction to Unity for robot visualization.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "3.3 Physics simulation and sensor simulation",
+    "permalink": "/docs/Chapter 3 Robot Simulation with Gazebo/Gazebo_Physics_Sensors"
+  },
+  "next": {
+    "title": "3.2 URDF and SDF robot description formats",
+    "permalink": "/docs/Chapter 3 Robot Simulation with Gazebo/URDF and SDF robot description formats"
+  }
+}

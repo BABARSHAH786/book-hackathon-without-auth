@@ -1,0 +1,20 @@
+{
+  "id": "physical_ai_introduction",
+  "title": "**Introduction to the Physical AI & Robotics Course**",
+  "description": "This book covers the complete journey of learning Physical AI, Robotics, Simulation, Perception, and Robot Intelligence using modern tools like ROS 2, Gazebo, Unity, and NVIDIA Isaac. The curriculum is organized week-by-week to help you build strong foundations and gradually move toward advanced humanoid robotics.",
+  "source": "@site/docs/physical_ai_introduction.md",
+  "sourceDirName": ".",
+  "slug": "/physical_ai_introduction",
+  "permalink": "/docs/physical_ai_introduction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/physical_ai_introduction.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "6.2 Speech recognition and natural language understanding",
+    "permalink": "/docs/Chapter 6 Conversational Robotics/Speech recognition and natural language understanding"
+  }
+}

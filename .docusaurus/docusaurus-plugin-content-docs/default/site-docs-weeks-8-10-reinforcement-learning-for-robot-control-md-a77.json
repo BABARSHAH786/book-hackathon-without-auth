@@ -1,0 +1,24 @@
+{
+  "id": "Weeks 8-10/Reinforcement learning for robot control",
+  "title": "Week 8–10: NVIDIA Isaac Platform",
+  "description": "Topic: Reinforcement Learning for Robot Control",
+  "source": "@site/docs/Weeks 8-10/Reinforcement learning for robot control.md",
+  "sourceDirName": "Weeks 8-10",
+  "slug": "/Weeks 8-10/Reinforcement learning for robot control",
+  "permalink": "/docs/Weeks 8-10/Reinforcement learning for robot control",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Weeks 8-10/Reinforcement learning for robot control.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Week 8–10: NVIDIA Isaac Platform",
+    "permalink": "/docs/Weeks 8-10/NVIDIA Isaac SDK and Isaac Sim"
+  },
+  "next": {
+    "title": "Week 8–10: NVIDIA Isaac Platform",
+    "permalink": "/docs/Weeks 8-10/Sim-to-real transfer techniques"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "module-1-ros2/chapter-5-launch-files-packages",
+  "title": "chapter-5-launch-files-packages",
+  "description": "<!-- ---",
+  "source": "@site/docs/module-1-ros2/chapter-5-launch-files-packages.md",
+  "sourceDirName": "module-1-ros2",
+  "slug": "/module-1-ros2/chapter-5-launch-files-packages",
+  "permalink": "/docs/module-1-ros2/chapter-5-launch-files-packages",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-1-ros2/chapter-5-launch-files-packages.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "chapter-3-services-actions-parameters",
+    "permalink": "/docs/module-1-ros2/chapter-3-services-actions-parameters"
+  },
+  "next": {
+    "title": "Tutorial Intro",
+    "permalink": "/docs/intro"
+  }
+}

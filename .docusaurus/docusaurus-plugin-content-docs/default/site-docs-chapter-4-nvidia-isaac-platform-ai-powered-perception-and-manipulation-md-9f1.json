@@ -1,0 +1,24 @@
+{
+  "id": "Chapter 4 NVIDIA Isaac Platform/AI-powered perception and manipulation",
+  "title": "4.2 AI-powered perception and manipulation",
+  "description": "1. Overview",
+  "source": "@site/docs/Chapter 4 NVIDIA Isaac Platform/AI-powered perception and manipulation.md",
+  "sourceDirName": "Chapter 4 NVIDIA Isaac Platform",
+  "slug": "/Chapter 4 NVIDIA Isaac Platform/AI-powered perception and manipulation",
+  "permalink": "/docs/Chapter 4 NVIDIA Isaac Platform/AI-powered perception and manipulation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Chapter 4 NVIDIA Isaac Platform/AI-powered perception and manipulation.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "3.1 Gazebo simulation environment setup",
+    "permalink": "/docs/Chapter 3 Robot Simulation with Gazebo/gazebo_setup"
+  },
+  "next": {
+    "title": "4.1 NVIDIA Isaac SDK and Isaac Sim",
+    "permalink": "/docs/Chapter 4 NVIDIA Isaac Platform/NVIDIA Isaac SDK and Isaac Sim"
+  }
+}

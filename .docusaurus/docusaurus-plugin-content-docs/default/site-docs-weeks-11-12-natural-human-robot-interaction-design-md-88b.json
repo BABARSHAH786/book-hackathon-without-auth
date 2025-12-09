@@ -1,0 +1,20 @@
+{
+  "id": "Weeks 11-12/Natural human-robot interaction design",
+  "title": "Weeks 11-12: Humanoid Robot Development",
+  "description": "Topic: Natural Human-Robot Interaction Design",
+  "source": "@site/docs/Weeks 11-12/Natural human-robot interaction design.md",
+  "sourceDirName": "Weeks 11-12",
+  "slug": "/Weeks 11-12/Natural human-robot interaction design",
+  "permalink": "/docs/Weeks 11-12/Natural human-robot interaction design",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Weeks 11-12/Natural human-robot interaction design.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "**Weeks 11–12: Humanoid Robot Development**",
+    "permalink": "/docs/Weeks 11-12/Manipulation and grasping with humanoid hands"
+  }
+}

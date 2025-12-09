@@ -1,0 +1,24 @@
+{
+  "id": "module-1-ros2/chapter-2-nodes-topics",
+  "title": "chapter-2-nodes-topics",
+  "description": "<!-- ---",
+  "source": "@site/docs/module-1-ros2/chapter-2-nodes-topics.md",
+  "sourceDirName": "module-1-ros2",
+  "slug": "/module-1-ros2/chapter-2-nodes-topics",
+  "permalink": "/docs/module-1-ros2/chapter-2-nodes-topics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-1-ros2/chapter-2-nodes-topics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "chapter-1-intro-ros2",
+    "permalink": "/docs/module-1-ros2/chapter-1-intro-ros2"
+  },
+  "next": {
+    "title": "chapter-3-services-actions-parameters",
+    "permalink": "/docs/module-1-ros2/chapter-3-services-actions-parameters"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "Weeks 11-12/Bipedal locomotion and balance control",
+  "title": "**Weeks 11–12: Humanoid Robot Development**",
+  "description": "---",
+  "source": "@site/docs/Weeks 11-12/Bipedal locomotion and balance control.md",
+  "sourceDirName": "Weeks 11-12",
+  "slug": "/Weeks 11-12/Bipedal locomotion and balance control",
+  "permalink": "/docs/Weeks 11-12/Bipedal locomotion and balance control",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Weeks 11-12/Bipedal locomotion and balance control.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Week 13: Conversational Robotics",
+    "permalink": "/docs/Week 13/Speech recognition and natural language understanding"
+  },
+  "next": {
+    "title": "**Weeks 11–12: Humanoid Robot Development**",
+    "permalink": "/docs/Weeks 11-12/Humanoid robot kinematics and dynamics"
+  }
+}

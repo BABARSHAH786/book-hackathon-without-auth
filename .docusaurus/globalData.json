@@ -1,0 +1,166 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "Chapter 1 Introduction to Physical AI/digital-to-physical",
+              "path": "/docs/Chapter 1 Introduction to Physical AI/digital-to-physical",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 1 Introduction to Physical AI/history-evolution",
+              "path": "/docs/Chapter 1 Introduction to Physical AI/history-evolution",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 1 Introduction to Physical AI/humanoid-landscape",
+              "path": "/docs/Chapter 1 Introduction to Physical AI/humanoid-landscape",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 1 Introduction to Physical AI/introduction",
+              "path": "/docs/Chapter 1 Introduction to Physical AI/introduction",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 1 Introduction to Physical AI/sensor-systems",
+              "path": "/docs/Chapter 1 Introduction to Physical AI/sensor-systems",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 2 ROS 2 Fundamentals/introduction",
+              "path": "/docs/Chapter 2 ROS 2 Fundamentals/introduction",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 2 ROS 2 Fundamentals/Launch files ka istemal aur parameter management",
+              "path": "/docs/Chapter 2 ROS 2 Fundamentals/Launch files ka istemal aur parameter management",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 2 ROS 2 Fundamentals/nodes-topics-services",
+              "path": "/docs/Chapter 2 ROS 2 Fundamentals/nodes-topics-services",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 2 ROS 2 Fundamentals/python-rclpy",
+              "path": "/docs/Chapter 2 ROS 2 Fundamentals/python-rclpy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 2 ROS 2 Fundamentals/ROS 2 architecture aur core concepts.",
+              "path": "/docs/Chapter 2 ROS 2 Fundamentals/ROS 2 architecture aur core concepts.",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 3 Robot Simulation with Gazebo/Gazebo_Physics_Sensors",
+              "path": "/docs/Chapter 3 Robot Simulation with Gazebo/Gazebo_Physics_Sensors",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 3 Robot Simulation with Gazebo/gazebo_setup",
+              "path": "/docs/Chapter 3 Robot Simulation with Gazebo/gazebo_setup",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 3 Robot Simulation with Gazebo/Introduction to Unity for robot visualization",
+              "path": "/docs/Chapter 3 Robot Simulation with Gazebo/Introduction to Unity for robot visualization",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 3 Robot Simulation with Gazebo/URDF and SDF robot description formats",
+              "path": "/docs/Chapter 3 Robot Simulation with Gazebo/URDF and SDF robot description formats",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 4 NVIDIA Isaac Platform/AI-powered perception and manipulation",
+              "path": "/docs/Chapter 4 NVIDIA Isaac Platform/AI-powered perception and manipulation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 4 NVIDIA Isaac Platform/NVIDIA Isaac SDK and Isaac Sim",
+              "path": "/docs/Chapter 4 NVIDIA Isaac Platform/NVIDIA Isaac SDK and Isaac Sim",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 4 NVIDIA Isaac Platform/Reinforcement learning for robot control",
+              "path": "/docs/Chapter 4 NVIDIA Isaac Platform/Reinforcement learning for robot control",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 4 NVIDIA Isaac Platform/Sim-to-real transfer techniques",
+              "path": "/docs/Chapter 4 NVIDIA Isaac Platform/Sim-to-real transfer techniques",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 5 Humanoid Robot Development/Bipedal locomotion and balance control",
+              "path": "/docs/Chapter 5 Humanoid Robot Development/Bipedal locomotion and balance control",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 5 Humanoid Robot Development/Humanoid robot kinematics and dynamics",
+              "path": "/docs/Chapter 5 Humanoid Robot Development/Humanoid robot kinematics and dynamics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 5 Humanoid Robot Development/Manipulation and grasping with humanoid hands",
+              "path": "/docs/Chapter 5 Humanoid Robot Development/Manipulation and grasping with humanoid hands",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 5 Humanoid Robot Development/Natural human-robot interaction design",
+              "path": "/docs/Chapter 5 Humanoid Robot Development/Natural human-robot interaction design",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 6 Conversational Robotics/Integrating GPT models for conversational AI in robots",
+              "path": "/docs/Chapter 6 Conversational Robotics/Integrating GPT models for conversational AI in robots",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 6 Conversational Robotics/Multi-modal interaction",
+              "path": "/docs/Chapter 6 Conversational Robotics/Multi-modal interaction",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Chapter 6 Conversational Robotics/Speech recognition and natural language understanding",
+              "path": "/docs/Chapter 6 Conversational Robotics/Speech recognition and natural language understanding",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  },
+  "docusaurus-biel-plugin": {
+    "default": {
+      "project": "<t3esmq3oft>",
+      "headerTitle": "My Book",
+      "version": "latest",
+      "id": "default"
+    }
+  }
+}

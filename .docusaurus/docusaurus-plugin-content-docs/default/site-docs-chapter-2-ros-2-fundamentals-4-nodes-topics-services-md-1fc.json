@@ -1,0 +1,28 @@
+{
+  "id": "Chapter 2 ROS 2 Fundamentals/nodes-topics-services",
+  "title": "2.2 Nodes, Topics, Services, and Actions",
+  "description": "Learning Objectives",
+  "source": "@site/docs/Chapter 2 ROS 2 Fundamentals/4. nodes-topics-services.md",
+  "sourceDirName": "Chapter 2 ROS 2 Fundamentals",
+  "slug": "/Chapter 2 ROS 2 Fundamentals/nodes-topics-services",
+  "permalink": "/docs/Chapter 2 ROS 2 Fundamentals/nodes-topics-services",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Chapter 2 ROS 2 Fundamentals/4. nodes-topics-services.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "2.2 Nodes, Topics, Services, and Actions",
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "2.1 ROS 2 Architecture and Core Concepts",
+    "permalink": "/docs/Chapter 2 ROS 2 Fundamentals/ROS 2 architecture aur core concepts."
+  },
+  "next": {
+    "title": "2.3 Building ROS 2 packages with Python",
+    "permalink": "/docs/Chapter 2 ROS 2 Fundamentals/python-rclpy"
+  }
+}

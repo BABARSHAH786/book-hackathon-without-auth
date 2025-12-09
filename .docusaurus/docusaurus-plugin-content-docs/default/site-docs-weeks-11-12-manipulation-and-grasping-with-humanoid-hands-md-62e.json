@@ -1,0 +1,24 @@
+{
+  "id": "Weeks 11-12/Manipulation and grasping with humanoid hands",
+  "title": "**Weeks 11–12: Humanoid Robot Development**",
+  "description": "Chapter: Manipulation and Grasping with Humanoid Hands",
+  "source": "@site/docs/Weeks 11-12/Manipulation and grasping with humanoid hands.md",
+  "sourceDirName": "Weeks 11-12",
+  "slug": "/Weeks 11-12/Manipulation and grasping with humanoid hands",
+  "permalink": "/docs/Weeks 11-12/Manipulation and grasping with humanoid hands",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Weeks 11-12/Manipulation and grasping with humanoid hands.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "**Weeks 11–12: Humanoid Robot Development**",
+    "permalink": "/docs/Weeks 11-12/Humanoid robot kinematics and dynamics"
+  },
+  "next": {
+    "title": "Weeks 11-12: Humanoid Robot Development",
+    "permalink": "/docs/Weeks 11-12/Natural human-robot interaction design"
+  }
+}

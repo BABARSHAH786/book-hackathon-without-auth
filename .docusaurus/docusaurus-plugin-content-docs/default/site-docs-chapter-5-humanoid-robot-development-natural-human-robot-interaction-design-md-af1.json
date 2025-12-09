@@ -1,0 +1,24 @@
+{
+  "id": "Chapter 5 Humanoid Robot Development/Natural human-robot interaction design",
+  "title": "5.4 Natural human-robot interaction design",
+  "description": "Topic: Natural Human-Robot Interaction Design",
+  "source": "@site/docs/Chapter 5 Humanoid Robot Development/Natural human-robot interaction design.md",
+  "sourceDirName": "Chapter 5 Humanoid Robot Development",
+  "slug": "/Chapter 5 Humanoid Robot Development/Natural human-robot interaction design",
+  "permalink": "/docs/Chapter 5 Humanoid Robot Development/Natural human-robot interaction design",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Chapter 5 Humanoid Robot Development/Natural human-robot interaction design.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "5.3 Manipulation and grasping with humanoid hands",
+    "permalink": "/docs/Chapter 5 Humanoid Robot Development/Manipulation and grasping with humanoid hands"
+  },
+  "next": {
+    "title": "6.1 Integrating GPT models for conversational AI in robots",
+    "permalink": "/docs/Chapter 6 Conversational Robotics/Integrating GPT models for conversational AI in robots"
+  }
+}

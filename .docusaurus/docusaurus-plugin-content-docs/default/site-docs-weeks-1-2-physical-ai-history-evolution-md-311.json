@@ -1,0 +1,24 @@
+{
+  "id": "weeks-1-2-physical-ai/history-evolution",
+  "title": "History and Evolution of Robotics to Physical AI",
+  "description": "Learning Objectives",
+  "source": "@site/docs/weeks-1-2-physical-ai/history-evolution.md",
+  "sourceDirName": "weeks-1-2-physical-ai",
+  "slug": "/weeks-1-2-physical-ai/history-evolution",
+  "permalink": "/docs/weeks-1-2-physical-ai/history-evolution",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/weeks-1-2-physical-ai/history-evolution.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "From Digital AI to Robots That Understand Physical Laws",
+    "permalink": "/docs/weeks-1-2-physical-ai/digital-to-physical"
+  },
+  "next": {
+    "title": "Overview of Humanoid Robotics Landscape",
+    "permalink": "/docs/weeks-1-2-physical-ai/humanoid-landscape"
+  }
+}
