@@ -3142,3 +3142,364 @@ export default function Home() {
     </Layout>
   );
 }
+
+
+
+
+
+
+
+// import { useState, useEffect, useRef } from 'react';
+// import { Bot, MessageCircle, X, Send, Loader, Sparkles, User } from 'lucide-react';
+
+// // ==================== WORKING CHATBOT WITH TEXT SELECTION ====================
+// function ChatBot() {
+//   const [isOpen, setIsOpen] = useState(false);
+//   const [messages, setMessages] = useState([]);
+//   const [input, setInput] = useState('');
+//   const [isLoading, setIsLoading] = useState(false);
+//   const messagesEndRef = useRef(null);
+
+//   // Gemini API Configuration
+//   const API_KEY = 'AIzaSyDedZHxU__inYefA6yLo8fEZYNy0hX8yxQ';
+//   const API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
+
+//   // Auto-scroll to bottom
+//   useEffect(() => {
+//     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+//   }, [messages]);
+
+//   // ========== TEXT SELECTION WITH CTRL+C ==========
+//   useEffect(() => {
+//     const handleCopy = () => {
+//       const selected = window.getSelection().toString().trim();
+//       if (selected && selected.length > 10) {
+//         console.log('✅ Text copied:', selected);
+        
+//         // Open chatbot and paste text
+//         setTimeout(() => {
+//           setIsOpen(true);
+//           setInput(`Explain this from the book:\n\n"${selected}"`);
+          
+//           // Focus input
+//           setTimeout(() => {
+//             const inputEl = document.querySelector('.chat-input-field');
+//             if (inputEl) inputEl.focus();
+//           }, 300);
+//         }, 200);
+//       }
+//     };
+
+//     document.addEventListener('copy', handleCopy);
+//     return () => document.removeEventListener('copy', handleCopy);
+//   }, []);
+
+//   // ========== SEND MESSAGE TO GEMINI ==========
+//   const sendMessage = async () => {
+//     if (!input.trim() || isLoading) return;
+
+//     const userMessage = input.trim();
+    
+//     // Add user message
+//     setMessages(prev => [...prev, { 
+//       role: 'user', 
+//       content: userMessage,
+//       timestamp: new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' })
+//     }]);
+    
+//     setInput('');
+//     setIsLoading(true);
+
+//     try {
+//       // Call Gemini API
+//       const response = await fetch(`${API_URL}?key=${API_KEY}`, {
+//         method: 'POST',
+//         headers: { 'Content-Type': 'application/json' },
+//         body: JSON.stringify({
+//           contents: [{
+//             role: 'user',
+//             parts: [{ text: userMessage }]
+//           }],
+//           generationConfig: {
+//             temperature: 0.7,
+//             topP: 0.95,
+//             maxOutputTokens: 2048,
+//           }
+//         })
+//       });
+
+//       if (!response.ok) {
+//         throw new Error(`API Error: ${response.status}`);
+//       }
+
+//       const data = await response.json();
+//       const aiResponse = data.candidates[0].content.parts[0].text;
+      
+//       setMessages(prev => [...prev, {
+//         role: 'assistant',
+//         content: aiResponse,
+//         timestamp: new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' })
+//       }]);
+
+//     } catch (error) {
+//       console.error('Error:', error);
+//       setMessages(prev => [...prev, {
+//         role: 'assistant',
+//         content: 'Sorry, I encountered an error. Please try again.',
+//         timestamp: new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' })
+//       }]);
+//     } finally {
+//       setIsLoading(false);
+//     }
+//   };
+
+//   const handleKeyPress = (e) => {
+//     if (e.key === 'Enter' && !e.shiftKey) {
+//       e.preventDefault();
+//       sendMessage();
+//     }
+//   };
+
+//   return (
+//     <>
+//       {/* ========== FLOATING CHAT BUTTON ========== */}
+//       {!isOpen && (
+//         <button
+//           onClick={() => setIsOpen(true)}
+//           style={{
+//             position: 'fixed',
+//             bottom: '2rem',
+//             right: '2rem',
+//             width: '60px',
+//             height: '60px',
+//             borderRadius: '50%',
+//             background: 'linear-gradient(135deg, #9333ea 0%, #3b82f6 100%)',
+//             border: 'none',
+//             boxShadow: '0 8px 32px rgba(147, 51, 234, 0.4)',
+//             cursor: 'pointer',
+//             display: 'flex',
+//             alignItems: 'center',
+//             justifyContent: 'center',
+//             zIndex: 1000,
+//             transition: 'all 0.3s ease',
+//             animation: 'pulse 2s infinite',
+//           }}
+//           onMouseEnter={(e) => e.currentTarget.style.transform = 'scale(1.1)'}
+//           onMouseLeave={(e) => e.currentTarget.style.transform = 'scale(1)'}
+//         >
+//           <MessageCircle size={28} color="white" />
+//         </button>
+//       )}
+
+//       {/* ========== CHAT WINDOW ========== */}
+//       {isOpen && (
+//         <div style={{
+//           position: 'fixed',
+//           bottom: '2rem',
+//           right: '2rem',
+//           width: '400px',
+//           height: '600px',
+//           background: 'rgba(15, 23, 42, 0.95)',
+//           backdropFilter: 'blur(20px)',
+//           borderRadius: '1.5rem',
+//           boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.5)',
+//           border: '1px solid rgba(147, 51, 234, 0.3)',
+//           display: 'flex',
+//           flexDirection: 'column',
+//           zIndex: 1000,
+//           overflow: 'hidden',
+//         }}>
+          
+//           {/* ========== HEADER ========== */}
+//           <div style={{
+//             padding: '1.5rem',
+//             background: 'linear-gradient(135deg, #9333ea 0%, #3b82f6 100%)',
+//             display: 'flex',
+//             alignItems: 'center',
+//             justifyContent: 'space-between',
+//           }}>
+//             <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+//               <Bot size={24} color="white" />
+//               <div>
+//                 <h3 style={{ margin: 0, fontSize: '1.125rem', fontWeight: '700', color: 'white' }}>
+//                   Gemini AI Tutor
+//                 </h3>
+//                 <p style={{ margin: 0, fontSize: '0.75rem', color: 'rgba(255,255,255,0.8)' }}>
+//                   Copy text (Ctrl+C) to ask questions
+//                 </p>
+//               </div>
+//             </div>
+//             <button
+//               onClick={() => setIsOpen(false)}
+//               style={{
+//                 background: 'rgba(255,255,255,0.2)',
+//                 border: 'none',
+//                 borderRadius: '0.5rem',
+//                 padding: '0.5rem',
+//                 cursor: 'pointer',
+//                 display: 'flex',
+//                 alignItems: 'center',
+//                 transition: 'background 0.3s',
+//               }}
+//               onMouseEnter={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.3)'}
+//               onMouseLeave={(e) => e.currentTarget.style.background = 'rgba(255,255,255,0.2)'}
+//             >
+//               <X size={20} color="white" />
+//             </button>
+//           </div>
+
+//           {/* ========== MESSAGES ========== */}
+//           <div style={{
+//             flex: 1,
+//             overflowY: 'auto',
+//             padding: '1.5rem',
+//             display: 'flex',
+//             flexDirection: 'column',
+//             gap: '1rem',
+//           }}>
+            
+//             {/* Welcome Message */}
+//             {messages.length === 0 && (
+//               <div style={{
+//                 background: 'rgba(147, 51, 234, 0.1)',
+//                 border: '1px solid rgba(147, 51, 234, 0.3)',
+//                 borderRadius: '1rem',
+//                 padding: '1.5rem',
+//                 textAlign: 'center',
+//               }}>
+//                 <Sparkles size={32} color="#a78bfa" style={{ marginBottom: '0.5rem', margin: '0 auto' }} />
+//                 <p style={{ color: '#d1d5db', fontSize: '0.875rem', margin: '0.5rem 0 0 0' }}>
+//                   👋 Hi! I'm your AI tutor powered by Gemini.<br/>
+//                   <strong>Select any text and press Ctrl+C</strong> to ask questions!
+//                 </p>
+//               </div>
+//             )}
+            
+//             {/* Message List */}
+//             {messages.map((msg, idx) => (
+//               <div key={idx} style={{
+//                 display: 'flex',
+//                 justifyContent: msg.role === 'user' ? 'flex-end' : 'flex-start',
+//               }}>
+//                 <div style={{
+//                   maxWidth: '80%',
+//                   padding: '1rem',
+//                   borderRadius: '1rem',
+//                   background: msg.role === 'user' 
+//                     ? 'linear-gradient(135deg, #9333ea 0%, #3b82f6 100%)'
+//                     : 'rgba(255,255,255,0.05)',
+//                   border: msg.role === 'assistant' ? '1px solid rgba(255,255,255,0.1)' : 'none',
+//                 }}>
+//                   <div style={{
+//                     display: 'flex',
+//                     alignItems: 'center',
+//                     gap: '0.5rem',
+//                     marginBottom: '0.5rem',
+//                     fontSize: '0.75rem',
+//                     opacity: 0.7,
+//                     color: 'white'
+//                   }}>
+//                     {msg.role === 'user' ? <User size={12} /> : <Bot size={12} />}
+//                     <span>{msg.timestamp}</span>
+//                   </div>
+//                   <p style={{ 
+//                     margin: 0, 
+//                     color: 'white', 
+//                     fontSize: '0.875rem',
+//                     lineHeight: '1.6',
+//                     whiteSpace: 'pre-wrap'
+//                   }}>
+//                     {msg.content}
+//                   </p>
+//                 </div>
+//               </div>
+//             ))}
+            
+//             {/* Loading Indicator */}
+//             {isLoading && (
+//               <div style={{
+//                 display: 'flex',
+//                 alignItems: 'center',
+//                 gap: '0.5rem',
+//                 color: '#a78bfa',
+//               }}>
+//                 <Loader size={16} style={{ animation: 'spin 1s linear infinite' }} />
+//                 <span style={{ fontSize: '0.875rem' }}>Thinking...</span>
+//               </div>
+//             )}
+            
+//             <div ref={messagesEndRef} />
+//           </div>
+
+//           {/* ========== INPUT AREA ========== */}
+//           <div style={{
+//             padding: '1.5rem',
+//             borderTop: '1px solid rgba(255,255,255,0.1)',
+//             display: 'flex',
+//             gap: '0.75rem',
+//           }}>
+//             <input
+//               type="text"
+//               className="chat-input-field"
+//               value={input}
+//               onChange={(e) => setInput(e.target.value)}
+//               onKeyPress={handleKeyPress}
+//               placeholder="Ask a question... (or copy text)"
+//               disabled={isLoading}
+//               style={{
+//                 flex: 1,
+//                 padding: '0.75rem 1rem',
+//                 background: 'rgba(255,255,255,0.05)',
+//                 border: '1px solid rgba(255,255,255,0.1)',
+//                 borderRadius: '0.75rem',
+//                 color: 'white',
+//                 fontSize: '0.875rem',
+//                 outline: 'none',
+//               }}
+//             />
+//             <button
+//               onClick={sendMessage}
+//               disabled={isLoading || !input.trim()}
+//               style={{
+//                 padding: '0.75rem 1rem',
+//                 background: !input.trim()
+//                   ? 'rgba(147, 51, 234, 0.3)'
+//                   : 'linear-gradient(135deg, #9333ea 0%, #3b82f6 100%)',
+//                 border: 'none',
+//                 borderRadius: '0.75rem',
+//                 cursor: !input.trim() ? 'not-allowed' : 'pointer',
+//                 display: 'flex',
+//                 alignItems: 'center',
+//                 transition: 'all 0.3s',
+//               }}
+//             >
+//               <Send size={20} color="white" />
+//             </button>
+//           </div>
+//         </div>
+//       )}
+
+//       {/* ========== STYLES ========== */}
+//       <style>{`
+//         @keyframes pulse {
+//           0%, 100% { box-shadow: 0 8px 32px rgba(147, 51, 234, 0.4); }
+//           50% { box-shadow: 0 8px 48px rgba(147, 51, 234, 0.8); }
+//         }
+        
+//         @keyframes spin {
+//           to { transform: rotate(360deg); }
+//         }
+//       `}</style>
+//     </>
+//   );
+// }
+
+
+
+// export default ChatBot;
+
+
+
+
+
+
